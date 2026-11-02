@@ -1,0 +1,17 @@
+# Java / Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Environment and logs
+.env
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
